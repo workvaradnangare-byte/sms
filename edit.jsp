@@ -64,7 +64,7 @@
 					String url = "jdbc:mysql://sql12.freesqldatabase.com:3306/sql12843217";
 					Connection con = DriverManager.getConnection(url, "sql12843217", "m4QMUZBCtU");
 
-					String sql = "update student set name = ?, marks = ? where rno = ?";
+					String sql = "update sms set name = ?, marks = ? where rno = ?";
 					PreparedStatement pst = con.prepareStatement(sql);
 					pst.setString(1, name);
 					pst.setInt(2, marks);
